@@ -170,15 +170,7 @@
   * [7-Zip](https://www.7-zip.org)（GNU LGPLv2.1+ with unRAR restriction）
 
 問題與反饋
-----------
 
-如發現本分支卷軸模式或小狼毫程序有 bug，請到本分支 GitHub 回報：
-
-<https://github.com/qoocharly/weasel/issues>
-
-歡迎提交 pull request：
-
-<https://github.com/qoocharly/weasel/pulls>
 
 Rime 輸入法（不限於 Windows 平臺）功能、使用方法與配置相關的問題，請反饋到上游專案：
 
